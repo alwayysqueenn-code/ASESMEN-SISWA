@@ -1,0 +1,424 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* =========================
+   WARNA
+========================= */
+:root {
+    --sage: #b9d8c8;
+    --sage-dark: #5f8975;
+    --blue: #b8d3e8;
+    --blue-dark: #547b9c;
+    --mint: #e5f3ee;
+    --white: #ffffff;
+    --text: #344b43;
+    --muted: #71877e;
+    --background: #edf6f1;
+}
+
+/* =========================
+   RESET
+========================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    background-color: var(--background);
+}
+
+/* =========================
+   LOGIN PAGE
+========================= */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px;
+    background:
+        radial-gradient(circle at 12% 18%, rgba(185, 216, 200, 0.45), transparent 30%),
+        radial-gradient(circle at 88% 82%, rgba(184, 211, 232, 0.45), transparent 32%),
+        radial-gradient(circle at 80% 10%, rgba(255, 255, 255, 0.55), transparent 25%),
+        linear-gradient(135deg, #e4f2eb, #dceaf3);
+}
+
+/* Container halaman login */
+.login-container {
+    width: 100%;
+    max-width: 950px;
+}
+
+/* Header halaman */
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.login-header h2 {
+    color: var(--sage-dark);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.login-header h1 {
+    color: var(--sage-dark);
+    font-size: 27px;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1.5;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Pembungkus dua card */
+.login-wrapper {
+    width: 100%;
+    max-width: 950px;
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* =========================
+   CARD GAMBAR
+========================= */
+.login-image-card {
+    flex: 1;
+    min-width: 0;
+    background: #dcefe6;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 25px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 12px 35px rgba(63, 103, 85, 0.10);
+}
+
+.login-image-card img {
+    width: 100%;
+    flex: 1;
+    min-height: 350px;
+    object-fit: contain;
+    padding: 20px;
+}
+
+.image-caption {
+    padding: 22px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.65);
+}
+
+.image-caption h2 {
+    margin: 0 0 8px;
+    color: var(--sage-dark);
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.image-caption p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =========================
+   CARD LOGIN
+========================= */
+.login-form-card {
+    flex: 1;
+    min-width: 0;
+    max-width: 420px;
+    padding: 38px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 12px 35px rgba(63, 103, 85, 0.10);
+}
+
+/* Icon */
+.login-icon {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+/* Judul */
+.login-form-card h1 {
+    text-align: center;
+    color: var(--sage-dark);
+    font-size: 25px;
+    margin: 0 0 10px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+/* Deskripsi */
+.login-subtitle {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0 0 8px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.login-description {
+    text-align: center;
+    color: var(--text);
+    font-size: 13px;
+    margin: 0 0 25px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =========================
+   FORM
+========================= */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #c8ded3;
+    border-radius: 12px;
+    background: #f9fcfa;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    color: var(--text);
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group input:focus {
+    border-color: var(--sage-dark);
+    box-shadow: 0 0 0 3px rgba(185, 216, 200, 0.3);
+}
+
+/* =========================
+   TOMBOL
+========================= */
+.login-button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 13px;
+    border: none;
+    border-radius: 12px;
+    background: var(--blue);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.login-button:hover {
+    background: var(--blue-dark);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+.login-footer {
+    margin-top: 22px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =========================
+   HALAMAN LAIN
+========================= */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(185, 216, 200, 0.5);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(82, 120, 103, 0.08);
+}
+
+/* Heading */
+h1,
+h2,
+h3 {
+    color: var(--sage-dark);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Button umum */
+button,
+.btn {
+    border: none;
+    border-radius: 12px;
+    padding: 11px 20px;
+    background: var(--blue);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover,
+.btn:hover {
+    background: var(--blue-dark);
+    color: white;
+}
+
+/* Input umum */
+input,
+select,
+textarea {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--mint);
+    color: var(--sage-dark);
+    padding: 13px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #edf3ef;
+}
+
+/* Link */
+a {
+    color: var(--blue-dark);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .login-page {
+        padding: 20px;
+    }
+
+    .login-container {
+        max-width: 450px;
+    }
+
+    .login-header {
+        margin-bottom: 22px;
+    }
+
+    .login-header h2 {
+        font-size: 13px;
+    }
+
+    .login-header h1 {
+        font-size: 21px;
+    }
+
+    .login-wrapper {
+        max-width: 450px;
+        flex-direction: column;
+    }
+
+    .login-image-card img {
+        min-height: 250px;
+        max-height: 300px;
+    }
+
+    .login-form-card {
+        max-width: none;
+        padding: 28px 23px;
+    }
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}
+
+/* =========================
+   CORAK DEKORASI BACKGROUND
+========================= */
+.login-page {
+    position: relative;
+    isolation: isolate;
+}
+
+.login-page::before,
+.login-page::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.login-page::before {
+    top: 35px;
+    left: 35px;
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0px,
+        transparent 18px,
+        rgba(95, 137, 117, 0.10) 19px,
+        rgba(95, 137, 117, 0.10) 20px
+    );
+}
+
+.login-page::after {
+    bottom: 35px;
+    right: 35px;
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0px,
+        transparent 18px,
+        rgba(84, 123, 156, 0.10) 19px,
+        rgba(84, 123, 156, 0.10) 20px
+    );
+} 
